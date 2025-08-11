@@ -1,0 +1,48 @@
+// 1. Change Header Text
+document.getElementById('header-id').textContent = 'Welcome to My Website';
+
+// 2. Highlight by Class
+let highlights = document.getElementsByClassName('highlight');
+for (let i = 0; i < highlights.length; i++) {
+  highlights[i].style.backgroundColor = 'yellow';
+}
+
+// 3. Change All Paragraph Colors
+let paragraphs = document.getElementsByTagName('p');
+for (let i = 0; i < paragraphs.length; i++) {
+  paragraphs[i].style.color = 'blue';
+}
+
+// 4. First Button Change
+let firstButton = document.querySelector('button');
+firstButton.style.backgroundColor = 'green';
+
+// 5. All Links Underline
+let allLinks = document.querySelectorAll('a');
+allLinks.forEach(link => {
+  link.style.textDecoration = 'underline';
+});
+
+// 6. Change Image Source
+document.getElementById('my-image').src = 'https://example.com/new-image.jpg';
+
+// 7. Multiple Class Change
+let cards = document.getElementsByClassName('card');
+for (let i = 0; i < cards.length; i++) {
+  let currentSize = window.getComputedStyle(cards[i], null).getPropertyValue('font-size');
+  let newSize = parseFloat(currentSize) + 2 + 'px';
+  cards[i].style.fontSize = newSize;
+}
+
+// 8. Change Specific Paragraph by Class
+let infoParagraphs = document.querySelectorAll('.info');
+if (infoParagraphs.length >= 2) {
+  infoParagraphs[1].textContent = 'This is the updated second info paragraph.';
+}
+
+// 9. Add Border to First List Item
+let firstListItem = document.querySelector('ul li');
+firstListItem.style.border = '2px solid red';
+
+// 10. Count the Number of Buttons
+let allButtons = document.
